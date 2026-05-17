@@ -1,10 +1,10 @@
-# Design Patterns Video Game
+# Snake Patterns - Jeu de Serpent avec Design Patterns
 
-Un projet de jeu vidéo démontrant l'implémentation de 6 design patterns en Java avec JavaFX.
+Un jeu de serpent professionnel démontrant l'implémentation de 6 design patterns en Java avec JavaFX.
 
 ## 🎮 Description
 
-Ce projet est une application interactive qui illustre l'utilisation des design patterns dans le contexte du développement de jeux vidéo. Il implémente 6 patterns de conception différents avec une interface graphique JavaFX professionnelle.
+Snake Patterns est un jeu de serpent classique modernisé qui illustre l'utilisation professionnelle des design patterns dans le développement de jeux vidéo. Le projet implémente 6 patterns de conception avec une interface graphique JavaFX élégante et une architecture logicielle robuste.
 
 ## 🏗️ Design Patterns Implémentés
 
@@ -47,11 +47,12 @@ Ce projet est une application interactive qui illustre l'utilisation des design 
 
 ### Fonctionnalités de Jeu
 - Gestion des états (Menu, Playing, Pause, Game Over, Victory)
-- Power-ups (Bouclier, Boost de vitesse, Amélioration d'arme)
-- Types d'ennemis (Gobelin, Orc, Dragon, Squelette)
-- Suivi du score
-- Gestion des vies
-- Progression des niveaux
+- Contrôle du serpent avec les touches directionnelles
+- Système de nourriture et croissance du serpent
+- Détection de collisions (murs et soi-même)
+- Power-ups (Bouclier, Boost de vitesse, Amélioration)
+- Suivi du score et des niveaux
+- Mode multijoueur (TwoPlayerGameEngine)
 
 ## 🚀 Installation
 
@@ -99,9 +100,17 @@ jeux-main/
 ## 🎯 Utilisation
 
 1. **Lancer le jeu** : Cliquez sur "Start Game"
-2. **Pause** : Cliquez sur "Pause" pour mettre en pause
-3. **Reprendre** : Cliquez sur "Resume" pour continuer
-4. **Quitter** : Cliquez sur "Quit" pour sortir
+2. **Contrôler le serpent** : Utilisez les touches directionnelles (Haut, Bas, Gauche, Droite)
+3. **Manger la nourriture** : Guidez le serpent vers la nourriture pour grandir
+4. **Pause** : Cliquez sur "Pause" pour mettre en pause
+5. **Reprendre** : Cliquez sur "Resume" pour continuer
+6. **Quitter** : Cliquez sur "Quit" pour sortir
+
+**Règles du jeu :**
+- Le serpent grandit à chaque fois qu'il mange
+- Évitez les murs et votre propre corps
+- Accumulez le score en mangeant
+- Utilisez les power-ups pour des bonus temporaires
 
 ## 📊 Statistiques du Projet
 
@@ -130,10 +139,11 @@ Le projet inclut une documentation complète :
 
 L'architecture supporte facilement l'extension :
 - **Ajouter de nouveaux états** - Implémenter l'interface GameState
-- **Ajouter de nouveaux decorators** - Étendre CharacterDecorator
-- **Ajouter de nouveaux ennemis** - Ajouter à EnemyType enum
+- **Ajouter de nouveaux power-ups** - Étendre CharacterDecorator
+- **Ajouter de nouveaux types de nourriture** - Modifier la classe Food
 - **Ajouter de nouveaux événements** - Étendre GameEventListener
-- **Ajouter de nouveaux objets** - Implémenter GameObject
+- **Ajouter de nouveaux modes de jeu** - Étendre SnakeGameEngine
+- **Ajouter des obstacles** - Implémenter GameObject
 
 ## ✅ Qualité du Code
 
@@ -149,9 +159,9 @@ L'architecture supporte facilement l'extension :
 Projet réalisé dans le cadre du module Design Patterns.
 Année académique : 2025-2026
 
-## 📄 Licence
+## 🎯 Objectif Pédagogique
 
-Ce projet est à but éducatif.
+Ce projet démontre une compréhension approfondie des design patterns à travers un jeu de serpent interactif et professionnel.
 
 ---
 
