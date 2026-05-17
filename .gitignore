@@ -1,0 +1,36 @@
+# IDE
+.idea/
+.vscode/
+*.iml
+*.iws
+*.ipr
+.DS_Store
+
+# Build
+target/
+build/
+*.class
+*.jar
+*.war
+*.ear
+
+# Logs
+logs/
+*.log
+*.log.*
+
+# Dependencies
+.m2/
+node_modules/
+
+# OS
+Thumbs.db
+.DS_Store
+
+# Project specific
+*.swp
+*.swo
+*~
+.classpath
+.project
+.settings/

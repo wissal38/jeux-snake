@@ -1,0 +1,46 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<Configuration status="warn">
+    <Appenders>
+        <!-- Console Appender -->
+        <Console name="Console" target="SYSTEM_OUT">
+            <PatternLayout pattern="[%d{yyyy-MM-dd HH:mm:ss}] [%level] %msg%n"/>
+        </Console>
+
+        <!-- File Appender for all logs -->
+        <File name="FileAppender" fileName="logs/game.log">
+            <PatternLayout pattern="[%d{yyyy-MM-dd HH:mm:ss}] [%level] %msg%n"/>
+        </File>
+
+        <!-- File Appender for state changes -->
+        <File name="StateAppender" fileName="logs/state_changes.log">
+            <PatternLayout pattern="[%d{yyyy-MM-dd HH:mm:ss}] [STATE] %msg%n"/>
+        </File>
+
+        <!-- File Appender for decorators -->
+        <File name="DecoratorAppender" fileName="logs/decorators.log">
+            <PatternLayout pattern="[%d{yyyy-MM-dd HH:mm:ss}] [DECORATOR] %msg%n"/>
+        </File>
+    </Appenders>
+
+    <Loggers>
+        <Logger name="com.designpatterns.game.state" level="info">
+            <AppenderRef ref="StateAppender"/>
+            <AppenderRef ref="FileAppender"/>
+        </Logger>
+
+        <Logger name="com.designpatterns.game.decorator" level="info">
+            <AppenderRef ref="DecoratorAppender"/>
+            <AppenderRef ref="FileAppender"/>
+        </Logger>
+
+        <Logger name="com.designpatterns.game" level="info">
+            <AppenderRef ref="FileAppender"/>
+            <AppenderRef ref="Console"/>
+        </Logger>
+
+        <Root level="info">
+            <AppenderRef ref="FileAppender"/>
+            <AppenderRef ref="Console"/>
+        </Root>
+    </Loggers>
+</Configuration>
